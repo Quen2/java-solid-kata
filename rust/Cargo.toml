@@ -1,0 +1,14 @@
+[package]
+name = "rust-solid-kata"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "solid_kata"
+path = "src/lib.rs"
+
+[dev-dependencies]
+# Used by the tests to inspect the exercise sources (Rust has no runtime reflection).
+syn = { version = "2", features = ["full"] }
+quote = "1"
