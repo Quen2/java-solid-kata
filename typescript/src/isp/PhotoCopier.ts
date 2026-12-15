@@ -1,15 +1,13 @@
-import type { MultiFunctionDevice } from "./MultiFunctionDevice.js";
+// PhotoCopier.ts
+import type { Printer } from "./Printer.js";
+import type { Scanner } from "./Scanner.js";
 
-export class PhotoCopier implements MultiFunctionDevice {
+export class PhotoCopier implements Printer, Scanner {
   print(content: string): string {
     return "printing: " + content;
   }
 
   scan(content: string): string {
     return "scanning: " + content;
-  }
-
-  fax(content: string): string {
-    throw new Error("PhotoCopier cannot fax");
   }
 }

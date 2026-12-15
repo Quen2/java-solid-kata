@@ -1,5 +1,2 @@
-export class Bird {
-  fly(): string {
-    return "flap";
-  }
+export abstract class Bird {
 }

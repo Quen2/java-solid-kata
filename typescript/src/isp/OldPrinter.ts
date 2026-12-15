@@ -1,15 +1,8 @@
-import type { MultiFunctionDevice } from "./MultiFunctionDevice.js";
+// OldPrinter.ts
+import type { Printer } from "./Printer.js";
 
-export class OldPrinter implements MultiFunctionDevice {
+export class OldPrinter implements Printer {
   print(content: string): string {
     return "printing: " + content;
-  }
-
-  scan(content: string): string {
-    throw new Error("OldPrinter cannot scan");
-  }
-
-  fax(content: string): string {
-    throw new Error("OldPrinter cannot fax");
   }
 }
